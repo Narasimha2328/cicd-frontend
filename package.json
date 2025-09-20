@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Narasimha2328/cicd-frontend.git",
+  "homepage": "https://githubelan77.github.io/S214_CICD",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
